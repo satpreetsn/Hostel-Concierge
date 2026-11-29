@@ -5,6 +5,8 @@ description = "A multi-agent AI concierge system using LangGraph and MCP."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "langchain[mcp]>=1.5.2",
+    "langchain-ollama>=1.2.0",
     "langgraph>=1.2.23",
     "mcp[cli]>=2.3.0",
     "pydantic>=2.14.4",

@@ -1,0 +1,7 @@
+item_id,name,description,price,available
+ITEM001,Veg Sandwich,Fresh vegetable sandwich,100,true
+ITEM002,Paneer Wrap,Paneer wrapped with fresh vegetables,150,true
+ITEM003,Masala Dosa,Crispy dosa with potato masala,120,true
+ITEM004,Tea,Indian masala tea,30,true
+ITEM005,Coffee,Freshly brewed coffee,50,true
+ITEM006,Fresh Juice,Seasonal fresh fruit juice,80,false
